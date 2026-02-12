@@ -77,6 +77,7 @@ Provides a shortcut button to Create Item, enabling users to start a new entry d
 Overall, the dashboard serves as a central control panel, helping users monitor activity and quickly access the most important functions of NEOLink.
 
 
- ![alt](https://github.com/NEOLAiA-European-Universities-Alliance/NEOLink/blob/main/docs/img/NEOLink%20Dashboard.png)
-<img src="https://github.com/NEOLAiA-European-Universities-Alliance/NEOLink/blob/main/docs/img/NEOLink%20Dashboard.png" width="50%>
+ <p align="center">
+  <img src="https://github.com/NEOLAiA-European-Universities-Alliance/NEOLink/blob/main/docs/img/NEOLink%20Dashboard.png" width="50%>
+</p>
 
