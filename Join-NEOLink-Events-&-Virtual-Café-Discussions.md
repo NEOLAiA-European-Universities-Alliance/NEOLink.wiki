@@ -29,6 +29,7 @@ A short welcome discussion space where the Event Creator can briefly introduce t
 </p>
 The Welcome page is the first discussion area associated with the event. It is designed to offer a friendly introduction to participants who join the Virtual Café.
 Here, it is recommended that the Event Creator posts a short welcome message, introduces themselves briefly, and provides any additional useful information about the event. This may include the purpose of the activity, how the discussion space should be used, or what participants can expect as they join the group.
+
 ### Event Discussion Created from NEOLink
 This topic is automatically generated when an event is created on NEOLink. It serves as the main discussion space for the event, where participants can exchange ideas, ask questions, and interact around the event’s content.
 <p align="center">
