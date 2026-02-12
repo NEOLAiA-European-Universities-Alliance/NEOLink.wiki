@@ -1,7 +1,7 @@
 The NEOLink allows you to log in using your university credentials.
 
 <p align="center">
-  <img src="https://github.com/NEOLAiA-European-Universities-Alliance/NEOLink/blob/main/docs/img/Sign%20in%20page.png" width="50%">
+  <img src="https://github.com/NEOLAiA-European-Universities-Alliance/NEOLink/blob/main/docs/img/Sign%20in%20page.png" width="100%">
 </p>
 Here's how:
  
@@ -15,5 +15,5 @@ The user is presented with a Welcome page to begin using the platform:
 
 
 <p align="center">
-  <img src="https://github.com/NEOLAiA-European-Universities-Alliance/NEOLink/blob/main/docs/img/Welcome%20page.png" width="50%">
+  <img src="https://github.com/NEOLAiA-European-Universities-Alliance/NEOLink/blob/main/docs/img/Welcome%20page.png" width="100%">
 </p>
