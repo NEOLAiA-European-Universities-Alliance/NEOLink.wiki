@@ -1,3 +1,4 @@
+![alt](https://github.com/pinapalmieri/NEOLink-Images/blob/main/logoNEOLink.png)
 [NEOLink](https://books.neolaiacampus.eu/), the platform developed within the [NEOLAiA Alliance of European Universities](https://neolaiacampus.eu/) to support institutional collaboration and academic initiatives.
 
 NEOLink is the central platform used to create, manage, and publish academic and community-based initiatives within the NEOLAiA ecosystem, such as Focus Academy,  COIL courses, Blended Intensive Programmes, Virtual Exchange Courses, Summer School and NEOTeach initiatives programmes.
