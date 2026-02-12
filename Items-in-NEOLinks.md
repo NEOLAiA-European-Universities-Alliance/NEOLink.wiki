@@ -22,9 +22,9 @@ Sign-in-page.png
   Sign-in-page.png
 </a>
 <p align="center">
-  <img src="https://github.com/NEOLAiA-European-Universities-Alliance/NEOLink/blob/main/docs/img/00%20Items.png" width="50%">
+  <img src="https://github.com/NEOLAiA-European-Universities-Alliance/NEOLink/blob/main/docs/img/00%20Items.png" width="100%">
 </p>
 <p align="center">
-  <img src="https://github.com/NEOLAiA-European-Universities-Alliance/NEOLink/blob/main/docs/img/01%20Items.png" width="50%">
+  <img src="https://github.com/NEOLAiA-European-Universities-Alliance/NEOLink/blob/main/docs/img/01%20Items.png" width="100%">
 </p>
 
