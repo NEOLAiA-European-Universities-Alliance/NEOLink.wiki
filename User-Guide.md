@@ -8,7 +8,7 @@ An overview of the NEOLink platform, supporting users in the creation, managemen
 
 # NEOLink![alt](url)!
 
-## Introduction
+## What is NEOLink
 
 ## Installation
 
