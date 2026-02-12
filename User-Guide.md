@@ -8,7 +8,7 @@ An overview of the NEOLink platform, supporting users in the creation, managemen
 
 # NEOLink![alt](url)!
 
-## What is NEOLink
+## [What is NEOLink](https://github.com/NEOLAiA-European-Universities-Alliance/NEOLink/wiki/What-is-NEOLink)
 
 ## Installation
 
