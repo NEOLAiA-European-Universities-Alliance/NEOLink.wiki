@@ -10,11 +10,11 @@ If the user is already logged in, the icon takes them directly to the discussion
 The attached screenshot shows an example of how the discussion area appears once accessed.
 
 <p align="center">
-  <img src="https://github.com/NEOLAiA-European-Universities-Alliance/NEOLink/blob/main/docs/img/00%20Joining.png" width="50%">
+  <img src="https://github.com/NEOLAiA-European-Universities-Alliance/NEOLink/blob/main/docs/img/00%20Joining.png" width="100%">
 </p>
 
 <p align="center">
-  <img src="https://github.com/NEOLAiA-European-Universities-Alliance/NEOLink/blob/main/docs/img/01%20Joining.png" width="50%">
+  <img src="https://github.com/NEOLAiA-European-Universities-Alliance/NEOLink/blob/main/docs/img/01%20Joining.png" width="100%">
 </p>
 
 ## Discussion event in Virtual Cafè
@@ -25,7 +25,7 @@ To access the discussion, simply select "Open Discussion → from" the event pag
 ### Welcome discussion 
 A short welcome discussion space where the Event Creator can briefly introduce themselves, share a short bio, and provide essential information about how the event is organized. This helps participants understand the context and get oriented before joining the activities.
 <p align="center">
-  <img src="https://github.com/NEOLAiA-European-Universities-Alliance/NEOLink/blob/main/docs/img/02%20Joining.png" width="50%">
+  <img src="https://github.com/NEOLAiA-European-Universities-Alliance/NEOLink/blob/main/docs/img/02%20Joining.png" width="100%">
 </p>
 The Welcome page is the first discussion area associated with the event. It is designed to offer a friendly introduction to participants who join the Virtual Café.
 Here, it is recommended that the Event Creator posts a short welcome message, introduces themselves briefly, and provides any additional useful information about the event. This may include the purpose of the activity, how the discussion space should be used, or what participants can expect as they join the group.
@@ -33,9 +33,9 @@ Here, it is recommended that the Event Creator posts a short welcome message, in
 ### Event Discussion Created from NEOLink
 This topic is automatically generated when an event is created on NEOLink. It serves as the main discussion space for the event, where participants can exchange ideas, ask questions, and interact around the event’s content.
 <p align="center">
-  <img src="https://github.com/NEOLAiA-European-Universities-Alliance/NEOLink/blob/main/docs/img/03%20Joining.png" width="50%">
+  <img src="https://github.com/NEOLAiA-European-Universities-Alliance/NEOLink/blob/main/docs/img/03%20Joining.png" width="100%">
 </p>
 The Discussion Area in the Virtual Café provides users with detailed information about the event created in NEOLink. This space includes a structured event description, key details such as the event type and provider, and a direct link to the event page on NEOLink, allowing users to easily access all official information related to the activity.
 <p align="center">
-  <img src="https://github.com/NEOLAiA-European-Universities-Alliance/NEOLink/blob/main/docs/img/04%20Joining.png" width="50%">
+  <img src="https://github.com/NEOLAiA-European-Universities-Alliance/NEOLink/blob/main/docs/img/04%20Joining.png" width="100%">
 </p>
