@@ -18,3 +18,13 @@ After selecting the item type, users can proceed to:
 
  
 The item creation categories available in NEOLink, displayed as  selectable cards:
+Sign-in-page.png
+  Sign-in-page.png
+</a>
+<p align="center">
+  <img src="https://github.com/NEOLAiA-European-Universities-Alliance/NEOLink/blob/main/docs/img/00%20Items.png" width="50%">
+</p>
+<p align="center">
+  <img src="https://github.com/NEOLAiA-European-Universities-Alliance/NEOLink/blob/main/docs/img/01%20Items.png" width="50%">
+</p>
+
