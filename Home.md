@@ -12,5 +12,5 @@ Welcome to the NEOLink User Guide!
 * [Join NEOLink Events & Virtual Café Discussions](https://github.com/NEOLAiA-European-Universities-Alliance/NEOLink/wiki/Join-NEOLink-Events-&-Virtual-Caf%C3%A9-Discussions)
 
 <p align="center">
-  <img src="https://github.com/NEOLAiA-European-Universities-Alliance/NEOLink/blob/main/docs/img/NEOLink%20Overview.png" width="50%">
+  <img src="https://github.com/NEOLAiA-European-Universities-Alliance/NEOLink/blob/main/docs/img/NEOLink%20Overview.png" width="500%">
 </p>
