@@ -45,13 +45,13 @@ Overall, the dashboard serves as a central control panel, helping users monitor 
 The screen below shows the NEOLink dashboard, which is the main home page users see after logging into the platform. The dashboard provides a quick overview of the user’s account and recent activity.
 
 <p align="center">
-  <img src="https://github.com/NEOLAiA-European-Universities-Alliance/NEOLink/blob/main/docs/img/NEOLink%20Dashboard.png" width="50%">
+  <img src="https://github.com/NEOLAiA-European-Universities-Alliance/NEOLink/blob/main/docs/img/NEOLink%20Dashboard.png" width="100%">
 </p>
 
 
 At the top of the page, a navigation bar allows users to:
 <p align="center">
-  <img alt="image" src="https://github.com/NEOLAiA-European-Universities-Alliance/NEOLink/blob/main/docs/img/Navigation%20Bar.png" width="50%" />
+  <img alt="image" src="https://github.com/NEOLAiA-European-Universities-Alliance/NEOLink/blob/main/docs/img/Navigation%20Bar.png" width="100%" />
 </p>
 
 🏠 Home
