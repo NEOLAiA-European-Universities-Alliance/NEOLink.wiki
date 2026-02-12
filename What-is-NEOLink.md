@@ -18,6 +18,37 @@ After publication:
 
 * Interested users can discover the item, follow updates, and participate in discussions according to the group’s visibility settings.
 
+# Welcome banner
+In the centre of the page, a welcome banner displays a greeting message and confirms that the user is currently on the NEOLink dashboard.
+
+Below the banner, the page is divided into different information panels:
+
+* User panel
+Displays the user’s registered email address and account details.
+
+- Recent Items panel shows the most recently created items on the platform, including, for example, those displayed in the screenshot below:
+ -- “Eyes Wide Open: Learning to See Possible Inclusive Worlds”
+
+
+Each item includes the creation date and a short description, allowing users to quickly review recent additions.
+* “Eyes Wide Open: Learning to see possible inclusive worlds”
+
+- Recent Items panel
+  - “Eyes Wide Open: Learning to See Possible Inclusive Worlds”
+  - “Digital Storytelling for Cultural Heritage”
+
+Each item includes the creation date and a short description, allowing users to quickly review recent additions.
+
+* Quick Actions panel
+
+Provides a shortcut button to Create Item, enabling users to start a new entry directly from the dashboard.
+
+Overall, the dashboard serves as a central control panel, helping users monitor activity and quickly access the most important functions of NEOLink.
+
+ <p align="center">
+  <img src="https://github.com/NEOLAiA-European-Universities-Alliance/NEOLink/blob/main/docs/img/NEOLink%20Dashboard.png" width="50%>
+</p>
+
 # NEOLink Dashboard Overview
 
 <p align="center">
@@ -46,38 +77,5 @@ At the top of the page, a navigation bar allows users to:
 Shows items associated with the user (created by them or assigned to them).
 Provides a personalized view of the user’s own content.
 
-# Welcome banner
-In the centre of the page, a welcome banner displays a greeting message and confirms that the user is currently on the NEOLink dashboard.
 
-Below the banner, the page is divided into different information panels:
-
-* User panel
-Displays the user’s registered email address and account details.
-
-- Recent Items panel 
-Shows the most recently created items on the platform, including, for example, those displayed in the screenshot below:
- -- “Eyes Wide Open: Learning to See Possible Inclusive Worlds”
-
- -- “Digital Storytelling for Cultural Heritage”.
-
-
-Each item includes the creation date and a short description, allowing users to quickly review recent additions.
-* “Eyes Wide Open: Learning to see possible inclusive worlds”
-
-- Recent Items panel
-  - “Eyes Wide Open: Learning to See Possible Inclusive Worlds”
-  - “Digital Storytelling for Cultural Heritage”
-
-Each item includes the creation date and a short description, allowing users to quickly review recent additions.
-
-* Quick Actions panel
-
-Provides a shortcut button to Create Item, enabling users to start a new entry directly from the dashboard.
-
-Overall, the dashboard serves as a central control panel, helping users monitor activity and quickly access the most important functions of NEOLink.
-
-
- <p align="center">
-  <img src="https://github.com/NEOLAiA-European-Universities-Alliance/NEOLink/blob/main/docs/img/NEOLink%20Dashboard.png" width="50%>
-</p>
 
