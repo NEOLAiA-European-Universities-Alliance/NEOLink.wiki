@@ -1,7 +1,7 @@
 
 
 ![alt](https://github.com/pinapalmieri/NEOLink-Images/blob/main/logoNEOLink.png)
-<img width="1247" height="267" alt="image" src="https://github.com/pinapalmieri/NEOLink-Images/blob/main/logoNEOLink.png" />
+<img width="600" height="130" alt="image" src="https://github.com/pinapalmieri/NEOLink-Images/blob/main/logoNEOLink.png" />
 Welcome to the NEOLink!
 An overview of the NEOLink platform, supporting users in the creation, management, and publication of educational and collaborative items within the NEOLAiA alliance. It describes the main workflows for setting up different types of items—such as Focus Academy programmes, COIL courses, Blended Intensive Programmes, Virtual Exchange Courses, and NEOTeach initiatives—and explains how to configure related interaction spaces through the Virtual Café platform.
 
