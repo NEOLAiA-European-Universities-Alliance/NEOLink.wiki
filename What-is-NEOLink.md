@@ -19,5 +19,45 @@ Interested users can discover the item, follow updates, and participate in discu
 https://books.neolaiacampus.eu/link/16#bkmrk-the-screen-below-sho
 
 The screen below shows the NEOLink dashboard, which is the main home page users see after logging into the platform. The dashboard provides a quick overview of the user’s account and recent activity.
+
 <img width="1036" height="124" alt="image" src="https://github.com/user-attachments/assets/45174de7-89b8-4bc3-b92f-0f7b9335249a" />
+
+At the top of the page, a navigation bar allows users to:
+
+🏠 Home
+* Takes the user to the main page of the application.
+* Usually displays an overview or dashboard.
+📂 Browse Items
+* Allows the user to explore and view the list of available items.
+* May include search, filters, categories, and sorting options.
+➕ Create Item
+* Lets the user create a new item (e.g., a new record, file, form, task, etc.).
+* Usually opens a form for entering data.
+📝 My Items 
+Shows items associated with the user (created by them or assigned to them).
+Provides a personalized view of the user’s own content.
+# Welcome banner
+In the centre of the page, a welcome banner displays a greeting message and confirms that the user is currently on the NEOLink dashboard.
+
+Below the banner, the page is divided into different information panels:
+
+* User panel
+Displays the user’s registered email address and account details.
+
+* Recent Items panel ()
+Shows the most recently created items on the platform, including:
+
+* “Eyes Wide Open: Learning to see possible inclusive worlds”
+
+* “Digital Storytelling for Cultural Heritage”
+Each item includes the creation date and a short description, allowing users to quickly review recent additions.
+
+* Quick Actions panel
+Provides a shortcut button to Create Item, enabling users to start a new entry directly from the dashboard.
+
+Overall, the dashboard serves as a central control panel, helping users monitor activity and quickly access the most important functions of NEOLink.
+
+
+ 
+
 
