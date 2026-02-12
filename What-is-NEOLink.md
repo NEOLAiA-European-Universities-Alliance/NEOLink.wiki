@@ -27,17 +27,11 @@ Below the banner, the page is divided into different information panels:
 Displays the user’s registered email address and account details.
 
 - Recent Items panel shows the most recently created items on the platform, including, for example, those displayed in the screenshot below:
- -- “Eyes Wide Open: Learning to See Possible Inclusive Worlds”
-
-
-Each item includes the creation date and a short description, allowing users to quickly review recent additions.
-* “Eyes Wide Open: Learning to see possible inclusive worlds”
-
-- Recent Items panel
-  - “Eyes Wide Open: Learning to See Possible Inclusive Worlds”
-  - “Digital Storytelling for Cultural Heritage”
+   - “Eyes Wide Open: Learning to See Possible Inclusive Worlds”
+   - “Digital Storytelling for Cultural Heritage”
 
 Each item includes the creation date and a short description, allowing users to quickly review recent additions.
+
 
 * Quick Actions panel
 
@@ -45,21 +39,20 @@ Provides a shortcut button to Create Item, enabling users to start a new entry d
 
 Overall, the dashboard serves as a central control panel, helping users monitor activity and quickly access the most important functions of NEOLink.
 
- <p align="center">
-  <img src="https://github.com/NEOLAiA-European-Universities-Alliance/NEOLink/blob/main/docs/img/NEOLink%20Dashboard.png" width="50%>
-</p>
 
 # NEOLink Dashboard Overview
+
+The screen below shows the NEOLink dashboard, which is the main home page users see after logging into the platform. The dashboard provides a quick overview of the user’s account and recent activity.
 
 <p align="center">
   <img src="https://github.com/NEOLAiA-European-Universities-Alliance/NEOLink/blob/main/docs/img/NEOLink%20Dashboard.png" width="50%">
 </p>
 
-The screen below shows the NEOLink dashboard, which is the main home page users see after logging into the platform. The dashboard provides a quick overview of the user’s account and recent activity.
-
-<img width="1036" height="124" alt="image" src="https://github.com/user-attachments/assets/45174de7-89b8-4bc3-b92f-0f7b9335249a" />
 
 At the top of the page, a navigation bar allows users to:
+<p align="center">
+  <img alt="image" src="https://github.com/NEOLAiA-European-Universities-Alliance/NEOLink/blob/main/docs/img/Navigation%20Bar.png" width="50%" />
+</p>
 
 🏠 Home
 * Takes the user to the main page of the application.
@@ -74,8 +67,8 @@ At the top of the page, a navigation bar allows users to:
 * Usually opens a form for entering data.
 
 📝 My Items 
-Shows items associated with the user (created by them or assigned to them).
-Provides a personalized view of the user’s own content.
+* Shows items associated with the user (created by them or assigned to them).
+* Provides a personalized view of the user’s own content.
 
 
 
