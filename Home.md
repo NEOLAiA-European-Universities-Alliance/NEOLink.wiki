@@ -4,6 +4,8 @@ Welcome to the NEOLink User Guide!
   <img src="https://github.com/NEOLAiA-European-Universities-Alliance/NEOLink/blob/main/docs/img/logoNEOLink.png" width="40%">
 </p>
 
+## Table of contents
+
 * [What is NEOLink](https://github.com/NEOLAiA-European-Universities-Alliance/NEOLink/wiki/What-is-NEOLink)
 * [Target audience](https://github.com/NEOLAiA-European-Universities-Alliance/NEOLink/wiki/Target-audience)
 * [Sign in](https://github.com/NEOLAiA-European-Universities-Alliance/NEOLink/wiki/How-to-Log-In-to-NeoLink)
